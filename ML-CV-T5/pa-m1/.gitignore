@@ -3,3 +3,4 @@ usina_diario_out2026.csv
 inversores_5min_out2026.csv
 .venv/
 .ipynb_checkpoints/
+__pycache__
